@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Shrinivas K. Sonkar — Curriculum Vitae</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12161d;
+    --ink-soft:#1a212b;
+    --ink-line:rgba(245,241,231,0.14);
+    --paper:#f5f1e7;
+    --paper-card:#fffdf8;
+    --paper-line:rgba(18,22,28,0.13);
+    --brass:#a9803f;
+    --brass-bright:#cc9f52;
+    --text-hi:#f5f1e7;
+    --text-hi-mute:rgba(245,241,231,0.64);
+    --text-lo:#1a1d23;
+    --text-lo-mute:rgba(26,29,35,0.62);
+    --serif:'Newsreader', serif;
+    --sans:'Inter', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+    --radius:2px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--text-lo);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--brass); color:#fff;}
+  a{color:inherit;}
+  .container{max-width:1180px; margin:0 auto; padding:0 32px;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:50;
+    background:rgba(18,22,29,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--ink-line);
+    color:var(--text-hi);
+  }
+  .topbar-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 32px; max-width:1180px; margin:0 auto;
+  }
+  .brand{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:.08em;
+    text-transform:uppercase; color:var(--text-hi-mute);
+  }
+  .brand strong{color:var(--brass-bright); font-weight:600;}
+  .topnav{display:flex; gap:22px; font-family:var(--mono); font-size:12px; letter-spacing:.04em;}
+  .topnav a{text-decoration:none; color:var(--text-hi-mute); white-space:nowrap; transition:color .15s;}
+  .topnav a:hover{color:var(--brass-bright);}
+  .navtoggle{display:none; background:none; border:1px solid var(--ink-line); color:var(--text-hi); font-family:var(--mono); font-size:11px; padding:6px 10px; letter-spacing:.06em; text-transform:uppercase; cursor:pointer; border-radius:var(--radius);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(1100px 480px at 82% -10%, rgba(204,159,82,0.14), transparent 60%),
+      linear-gradient(180deg, var(--ink) 0%, var(--ink-soft) 100%);
+    color:var(--text-hi);
+    padding:76px 0 46px;
+    border-bottom:1px solid var(--ink-line);
+  }
+  .eyebrow{
+    font-family:var(--mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--brass-bright); margin:0 0 20px; display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{content:''; width:26px; height:1px; background:var(--brass-bright); display:inline-block;}
+  h1.name{
+    font-family:var(--serif); font-weight:500; font-size:clamp(38px,6vw,64px);
+    line-height:1.04; margin:0 0 14px; letter-spacing:-0.01em;
+  }
+  .role-line{
+    font-size:18px; color:var(--text-hi-mute); max-width:640px; margin:0 0 6px; font-weight:500;
+  }
+  .role-line strong{color:var(--text-hi); font-weight:600;}
+  .institute-line{font-size:15px; color:var(--text-hi-mute); margin:0 0 28px;}
+  .contact-row{
+    display:flex; flex-wrap:wrap; gap:10px 26px; font-family:var(--mono); font-size:13px;
+    color:var(--text-hi-mute); padding-bottom:34px; border-bottom:1px solid var(--ink-line);
+    margin-bottom:34px;
+  }
+  .contact-row a{text-decoration:none; border-bottom:1px dotted rgba(245,241,231,0.35); padding-bottom:1px;}
+  .contact-row a:hover{color:var(--brass-bright); border-color:var(--brass-bright);}
+  .objective{
+    font-family:var(--serif); font-style:italic; font-size:19px; line-height:1.5;
+    color:rgba(245,241,231,0.86); max-width:760px; margin:0 0 34px; font-weight:400;
+  }
+  .stat-ledger{
+    display:grid; grid-template-columns:repeat(6,1fr); border-top:1px solid var(--ink-line);
+  }
+  .stat{
+    padding:18px 18px 0; border-left:1px solid var(--ink-line);
+  }
+  .stat:first-child{border-left:none; padding-left:0;}
+  .stat .n{font-family:var(--serif); font-size:30px; color:var(--brass-bright); font-weight:500; display:block;}
+  .stat .l{font-family:var(--mono); font-size:10.5px; letter-spacing:.04em; color:var(--text-hi-mute); text-transform:uppercase; display:block; margin-top:4px;}
+
+  /* ---------- layout: sidebar + main ---------- */
+  .layout{display:grid; grid-template-columns:220px 1fr; gap:56px; padding:52px 0 100px; align-items:start;}
+  .sidebar{position:sticky; top:70px;}
+  .sidebar-title{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--text-lo-mute); margin:0 0 14px;}
+  .docket{list-style:none; margin:0; padding:0; border-left:1px solid var(--paper-line);}
+  .docket li a{
+    display:block; text-decoration:none; color:var(--text-lo-mute); font-size:13.5px;
+    padding:7px 0 7px 16px; border-left:2px solid transparent; margin-left:-1px;
+    transition:color .15s, border-color .15s;
+  }
+  .docket li a .num{font-family:var(--mono); font-size:11px; color:var(--brass); margin-right:8px;}
+  .docket li a:hover, .docket li a.active{color:var(--text-lo); border-left-color:var(--brass);}
+
+  main{min-width:0;}
+
+  section.exhibit{margin-bottom:64px; scroll-margin-top:80px;}
+  .exhibit-head{margin-bottom:24px;}
+  .exhibit-label{font-family:var(--mono); font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--brass); margin:0 0 8px; display:block;}
+  .exhibit-title{font-family:var(--serif); font-size:29px; font-weight:500; margin:0; color:var(--text-lo); letter-spacing:-.005em;}
+  .exhibit-sub{font-size:14.5px; color:var(--text-lo-mute); margin:8px 0 0; max-width:640px;}
+
+  /* table (education / experience) */
+  .ledger-table{width:100%; border-collapse:collapse; font-size:14.5px;}
+  .ledger-table th{
+    text-align:left; font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--text-lo-mute); font-weight:500; padding:0 14px 10px 0; border-bottom:1px solid var(--paper-line);
+  }
+  .ledger-table td{padding:14px 14px 14px 0; border-bottom:1px solid var(--paper-line); vertical-align:top;}
+  .ledger-table tr:last-child td{border-bottom:none;}
+  .ledger-table .q{font-weight:600; color:var(--text-lo);}
+  .ledger-table td.num, .ledger-table th.num{font-family:var(--mono); color:var(--text-lo-mute);}
+
+  /* chips */
+  .chips{display:flex; flex-wrap:wrap; gap:9px;}
+  .chip{
+    font-family:var(--mono); font-size:12.5px; padding:7px 12px; border:1px solid var(--paper-line);
+    border-radius:var(--radius); color:var(--text-lo); background:var(--paper-card);
+  }
+
+  /* simple list (recognitions, bodies, responsibilities) */
+  .plain-list{list-style:none; margin:0; padding:0; display:grid; gap:10px;}
+  .plain-list li{
+    position:relative; padding-left:20px; font-size:15px; color:var(--text-lo);
+  }
+  .plain-list li::before{content:'—'; position:absolute; left:0; color:var(--brass);}
+
+  /* card grid (achievements / books) */
+  .card-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .card{
+    background:var(--paper-card); border:1px solid var(--paper-line); border-radius:var(--radius);
+    padding:18px 20px; position:relative;
+  }
+  .card .tag{
+    font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--brass); margin-bottom:8px; display:inline-block;
+  }
+  .card .ct{font-size:15px; font-weight:600; color:var(--text-lo); line-height:1.4; margin:0 0 6px;}
+  .card .cm{font-size:13px; color:var(--text-lo-mute); margin:0; line-height:1.5;}
+
+  /* entry list (publications, reviewer roles, workshops) */
+  .entry-list{list-style:none; margin:0; padding:0;}
+  .entry{
+    display:grid; grid-template-columns:112px 1fr; gap:20px; padding:16px 0; border-bottom:1px solid var(--paper-line);
+  }
+  .entry:first-child{padding-top:0;}
+  .entry-date{font-family:var(--mono); font-size:12px; color:var(--brass); padding-top:2px;}
+  .entry-title{font-size:15px; font-weight:600; color:var(--text-lo); margin:0 0 4px; line-height:1.4;}
+  .entry-venue{font-size:13.5px; color:var(--text-lo-mute); margin:0; line-height:1.5;}
+  .entry-role{
+    display:inline-block; font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.05em;
+    color:var(--brass); border:1px solid var(--paper-line); padding:2px 7px; border-radius:var(--radius); margin-bottom:6px;
+  }
+
+  .show-more{
+    display:inline-flex; align-items:center; gap:8px; margin-top:18px; background:none; cursor:pointer;
+    border:1px solid var(--paper-line); color:var(--text-lo); font-family:var(--mono); font-size:12px;
+    letter-spacing:.04em; text-transform:uppercase; padding:9px 16px; border-radius:var(--radius);
+    transition:border-color .15s, color .15s;
+  }
+  .show-more:hover{border-color:var(--brass); color:var(--brass);}
+  .show-more .arrow{transition:transform .2s;}
+  .show-more.open .arrow{transform:rotate(180deg);}
+
+  .search-box{
+    display:flex; align-items:center; gap:8px; border:1px solid var(--paper-line); border-radius:var(--radius);
+    padding:9px 12px; margin-bottom:20px; background:var(--paper-card); max-width:360px;
+  }
+  .search-box input{
+    border:none; outline:none; background:none; font-family:var(--sans); font-size:14px; width:100%; color:var(--text-lo);
+  }
+  .search-box svg{flex-shrink:0; opacity:.5;}
+  .no-results{font-size:14px; color:var(--text-lo-mute); font-style:italic; padding:12px 0;}
+
+  .hidden-item{display:none;}
+
+  /* footer */
+  footer{
+    background:var(--ink); color:var(--text-hi-mute); padding:52px 0 40px; border-top:1px solid var(--ink-line);
+  }
+  .footer-grid{display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:24px;}
+  .footer-name{font-family:var(--serif); font-size:20px; color:var(--text-hi); margin:0 0 6px;}
+  .footer-role{font-size:13px; margin:0;}
+  .sig-wrap{text-align:right;}
+  .sig-wrap img{height:44px; opacity:.9; filter:invert(1) brightness(1.6);}
+  .sig-cap{font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--text-hi-mute); margin-top:6px;}
+  .foot-rule{border:none; border-top:1px solid var(--ink-line); margin:36px 0 20px;}
+  .foot-meta{font-family:var(--mono); font-size:11.5px; color:rgba(245,241,231,0.42); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+
+  /* reveal animation */
+  .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* responsive */
+  @media (max-width: 980px){
+    .layout{grid-template-columns:1fr; gap:0;}
+    .sidebar{position:static; margin-bottom:36px;}
+    .docket{display:flex; flex-wrap:wrap; gap:4px 4px; border-left:none;}
+    .docket li a{border-left:none; border-bottom:2px solid transparent; padding:6px 10px; background:var(--paper-card); border:1px solid var(--paper-line); border-radius:var(--radius); margin-bottom:6px;}
+    .docket li a:hover, .docket li a.active{border-color:var(--brass); color:var(--text-lo);}
+    .card-grid{grid-template-columns:1fr;}
+    .stat-ledger{grid-template-columns:repeat(3,1fr); row-gap:20px;}
+    .stat:nth-child(4){border-left:none;}
+    .topnav{display:none;}
+    .navtoggle{display:inline-block;}
+  }
+  @media (max-width: 640px){
+    .container{padding:0 20px;}
+    .topbar-inner{padding:12px 20px;}
+    .hero{padding:56px 0 34px;}
+    .stat-ledger{grid-template-columns:repeat(2,1fr);}
+    .stat:nth-child(3){border-left:none;}
+    .entry{grid-template-columns:1fr; gap:4px;}
+    .entry-date{order:-1;}
+    .layout{padding:36px 0 60px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><strong>S.K. SONKAR</strong> — CURRICULUM VITAE</div>
+    <nav class="topnav" id="topnav"></nav>
+    <button class="navtoggle" id="navToggle">Sections</button>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <p class="eyebrow">Academic Dossier</p>
+    <h1 class="name" id="p-name">—</h1>
+    <p class="role-line"><strong id="p-role">—</strong></p>
+    <p class="institute-line" id="p-institute">—</p>
+    <div class="contact-row" id="p-contact"></div>
+    <p class="objective" id="p-objective">—</p>
+    <div class="stat-ledger" id="p-stats"></div>
+  </div>
+</header>
+
+<div class="container layout">
+  <aside class="sidebar" id="sidebar">
+    <p class="sidebar-title">Contents</p>
+    <ul class="docket" id="docket"></ul>
+  </aside>
+
+  <main id="main"></main>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name" id="f-name">—</p>
+        <p class="footer-role" id="f-role">—</p>
+      </div>
+      <div class="sig-wrap">
+        <img src="signature.png" alt="Signature">
+        <p class="sig-cap">Verified signature on file</p>
+      </div>
+    </div>
+    <hr class="foot-rule">
+    <div class="foot-meta">
+      <span id="f-contact">—</span>
+      <span>Built as an editable single-file website — update <code>SITE_DATA</code> to revise.</span>
+    </div>
+  </div>
+</footer>
+
+<script id="site-data" type="application/json">
+{
+  "person": {
+    "name": "Dr. Shrinivas K. Sonkar",
+    "role": "Head & Associate Professor, Department of Computer Engineering",
+    "institute": "Amrutvahini College of Engineering, Sangamner",
+    "location": "Dist. Ahmednagar – 422608, Maharashtra, India",
+    "phone": "+91 99700 61302",
+    "email": "sonkar83@gmail.com",
+    "objective": "Combine theoretical knowledge and practical experience to serve as a good academician — teaching, guiding research and contributing to the wider engineering community."
+  },
+  "stats": [
+    {
+      "n": "20",
+      "label": "Years in academia"
+    },
+    {
+      "n": "30+",
+      "label": "Papers published"
+    },
+    {
+      "n": "2",
+      "label": "Patents granted"
+    },
+    {
+      "n": "25+",
+      "label": "Reviewer / chair roles"
+    },
+    {
+      "n": "30+",
+      "label": "FDPs attended"
+    },
+    {
+      "n": "18",
+      "label": "Workshops organized"
+    }
+  ],
+  "education": [
+    {
+      "no": "1",
+      "qualification": "Ph.D. (Computer Engineering)",
+      "university": "Savitribai Phule Pune University",
+      "year": "2020",
+      "marks": "—",
+      "cls": "Awarded"
+    },
+    {
+      "no": "2",
+      "qualification": "M.E. (Computer Science & Engineering)",
+      "university": "MGM's College of Engineering, Nanded",
+      "year": "2010",
+      "marks": "62.00%",
+      "cls": "First Class"
+    },
+    {
+      "no": "3",
+      "qualification": "B.E. (Computer Science & Engineering)",
+      "university": "S.G.G.S Institute of Engg. & Tech., Nanded (SRTM University)",
+      "year": "2005",
+      "marks": "63.66%",
+      "cls": "First Class"
+    }
+  ],
+  "recognitions": [
+    "Recognized PG Teacher, University of Pune — Ref. No. BUTR/Engg./27/813",
+    "Recognized Ph.D. Guide, University of Pune — Ref. No. BOD/Sci. & Tech./18/335, dated 04/10/2022"
+  ],
+  "experience": [
+    {
+      "employer": "Amrutvahini College of Engg., Sangamner",
+      "post": "Associate Professor",
+      "period": "17/02/2024 – till date",
+      "approval": "Full Time Regular"
+    },
+    {
+      "employer": "Amrutvahini College of Engg., Sangamner",
+      "post": "Assistant Professor",
+      "period": "23/07/2010 – 16/02/2024",
+      "approval": "Full Time Regular"
+    },
+    {
+      "employer": "S.R.E.S. College of Engg., Kopargaon",
+      "post": "Lecturer",
+      "period": "24/07/2006 – 22/07/2010",
+      "approval": "Full Time Regular"
+    },
+    {
+      "employer": "Vijay Engg. College, Nizamabad, Andhra Pradesh",
+      "post": "Lecturer",
+      "period": "11/07/2005 – 23/07/2006",
+      "approval": "Ad-Hoc"
+    }
+  ],
+  "professionalBodies": [
+    "Life Member, Computer Society of India (CSI) — I1510024",
+    "Life Member, ISTE — LM67073",
+    "Life Member, Institution of Engineers (IE) — M-153347-3",
+    "Life Member, International Association of Engineers — LMIAENG-145691",
+    "Life Member, Institute of Research Engineers and Doctors — IRED-AM10100052327"
+  ],
+  "syllabusRoles": [
+    "Chairman — T.E. Computer (2019 Course), Cloud Computing",
+    "Chairman — S.E. AI-DS (2019 Course), Management Information System",
+    "Chairman — T.E. AI-DS (2019 Course), Pattern Recognition",
+    "Member — B.E. Computer (2019 Course), Software Testing & Quality Assurance"
+  ],
+  "responsibilities": [
+    "Head, Computer Engineering Department",
+    "ATAL Ranking Coordinator",
+    "SPOC, SWAYAM / NPTEL",
+    "Departmental PG Coordinator",
+    "Coordinator, ESDS Cloud Computing Excellence Center",
+    "Coordinator, AWS Cloud Computing Excellence Center",
+    "Coordinator, NVIDIA GPU Education Center",
+    "Chairman, Central Library",
+    "Member, R&D Cell"
+  ],
+  "domainAreas": [
+    "Cloud Computing",
+    "Machine Learning",
+    "Software Testing",
+    "Parallel & Distributed Computing",
+    "Network Security"
+  ],
+  "subjectsPG": [
+    "Machine Learning",
+    "Cloud Security",
+    "Business Intelligence & Data Mining",
+    "Information and Network Security",
+    "Network Programming",
+    "Information Retrieval and Web Mining",
+    "Web Mining"
+  ],
+  "subjectsUG": [
+    "Artificial Intelligence",
+    "Software Testing & Quality Assurance",
+    "Cloud Computing",
+    "Distributed Systems",
+    "Information and Cyber Security",
+    "Concurrent & Distributed Programming",
+    "Computer Networks",
+    "Object Oriented Modeling & Design",
+    "Theory of Computation",
+    "Discrete Structures",
+    "Network Information Security",
+    "Multimedia Systems",
+    "Management Information Systems"
+  ],
+  "achievements": [
+    {
+      "title": "Granted Design Patent — AI-Based Drone for Site Inspection",
+      "meta": "Design No. 450681-001 · 07/03/2025",
+      "tag": "Patent"
+    },
+    {
+      "title": "Granted Patent — Optimal Resource Management Strategies: A Virtual Machine Migration Perspective",
+      "meta": "Application No. 201721031953 · Granted 28/06/2024",
+      "tag": "Patent"
+    },
+    {
+      "title": "Published Patent — Payment Processing Platform with Payment Making Platform for Differentiated Payment Allocations Using Cryptocurrency",
+      "meta": "Application No. 202421007379 A · Published 23/02/2024",
+      "tag": "Patent"
+    },
+    {
+      "title": "Best Teacher Award 2025",
+      "meta": "Swapnpurti Education Sanstha, Jejuri, Pune",
+      "tag": "Award"
+    },
+    {
+      "title": "Engineering Achiever Award 2025",
+      "meta": "Institution of Engineers – Ahilyanagar Local Centre",
+      "tag": "Award"
+    },
+    {
+      "title": "Research Excellence Award 2020",
+      "meta": "Institute of Scholars (InSc), Bangalore",
+      "tag": "Award"
+    },
+    {
+      "title": "CSI Paper Presenter Award",
+      "meta": "International Conference, AY 2016–17",
+      "tag": "Award"
+    },
+    {
+      "title": "Best Paper Award, cPGCON 2017",
+      "meta": "“An Efficient Technique for Resource Management in Cloud Computing Environment” · Sandip Institute of Technology & Research Center, Nashik",
+      "tag": "Award"
+    }
+  ],
+  "booksPublished": [
+    {
+      "title": "Introduction to Software Testing",
+      "meta": "Amazon Kindle Edition · ASIN B0DJ88QYN7 · 1 October 2024"
+    },
+    {
+      "title": "Application of Blockchain Technology in Internet of Things, 1e (Paperback)",
+      "meta": "CiiT Publications · ISBN 9789361261398"
+    },
+    {
+      "title": "Optimum Space and Security in 3D Password Scheme",
+      "meta": "LAP Lambert Academic Publishing · ISSN 978-3-659-77635-9 · 31/08/2015"
+    }
+  ],
+  "publications": [
+    {
+      "title": "An Overview, Significance, and Uses of Blockchain Technology",
+      "venue": "ICIA-MET'25, MET's Institute of Engineering, Nashik · 8–10 Apr 2025 (UGC Care)",
+      "year": "2025"
+    },
+    {
+      "title": "Cloud-Ed: E-Learning Platform Using Smart Classroom Systems",
+      "venue": "Indian Journal of Technical Education, Vol. 47, Special Issue 1, Oct 2024 (UGC Care)",
+      "year": "2024"
+    },
+    {
+      "title": "Social Media Sentiment Analysis using AWS Cloud",
+      "venue": "Indian Journal of Technical Education, Vol. 47, Special Issue 1, Oct 2024 (UGC Care)",
+      "year": "2024"
+    },
+    {
+      "title": "A Survey on Comprehensive Challenges in Storage-as-a-Service in Cloud Computing",
+      "venue": "Indian Journal of Technical Education, Vol. 47, Special Issue 1, Oct 2024 (UGC Care)",
+      "year": "2024"
+    },
+    {
+      "title": "Machine Learning Solutions for Cyberbullying Detection: A Review of Recent Advances",
+      "venue": "Indian Journal of Technical Education, Vol. 47, Special Issue 1, Oct 2024 (UGC Care)",
+      "year": "2024"
+    },
+    {
+      "title": "Exploring Blockchain Application and Techniques for Healthcare Data Security and Privacy: A Review",
+      "venue": "Indian Journal of Technical Education, Vol. 47, Special Issue 2, May 2024 (UGC Care)",
+      "year": "2024"
+    },
+    {
+      "title": "Blockchain Integration in Medical Supply Chains: An Extensive Survey",
+      "venue": "Indian Journal of Technical Education, Vol. 47, Special Issue 2, May 2024 (UGC Care)",
+      "year": "2024"
+    },
+    {
+      "title": "Automatic Machine Learning-Based Epilepsy Detection",
+      "venue": "International Journal of Advanced Research in Science, Communication and Technology (IJARSCT), IF 7.301",
+      "year": "2023"
+    },
+    {
+      "title": "Automatic Epilepsy Detection using Machine Learning",
+      "venue": "IJFMR, Vol. 5, Issue 5, Sep–Oct 2023 · DOI 10.36948/ijfmr.2023.v05i05.8298",
+      "year": "2023"
+    },
+    {
+      "title": "A Research on Efficient Spam Detection Technique for IoT Devices Using Machine Learning",
+      "venue": "NeuroQuantology, Vol. 20, Issue 18, Nov 2022 · DOI 10.48047/NQ.2022.20.18.NQ88057 (Scopus)",
+      "year": "2022"
+    },
+    {
+      "title": "A Novel Approach for Tracing Medicines in Healthcare Supply-Chain to Avoid Counterfeiting Using Blockchain and QR Code",
+      "venue": "NeuroQuantology, Vol. 20, Issue 6, Jun 2022 · DOI 10.14704/Nq.2022.20.6.NQ22883 (Scopus)",
+      "year": "2022"
+    },
+    {
+      "title": "Indoor Navigation System for Public Evacuation in Emergency Situation",
+      "venue": "Journal of Physics: Conference Series, 2327 (2022) 012062 · DOI 10.1088/1742-6596/2327/1/012062 (Scopus)",
+      "year": "2022"
+    },
+    {
+      "title": "Machine Learning Approach for High-Risk Prediction of Cardiovascular Diseases",
+      "venue": "International Journal of Health Sciences, Vol. 6(S2), May 2022 · DOI 10.53730/ijhs.v6nS2.7828 (Scopus)",
+      "year": "2022"
+    },
+    {
+      "title": "Optimization of VM Migration Overhead Based on Decision Time Along With Hot and Cold Spot Parameter",
+      "venue": "Vidyabharati International Interdisciplinary Research Journal, Sep 2021 (Web of Science)",
+      "year": "2021"
+    },
+    {
+      "title": "Virtual Teaching Board Using Computer Vision",
+      "venue": "IJARSCT, Vol. 6, Issue 1, Jun 2021",
+      "year": "2021"
+    },
+    {
+      "title": "Load Prediction Analysis Based on Virtual Machine Execution Time using Optimal Sequencing Algorithm in Cloud Federated Environment",
+      "venue": "Springer International Journal of Information Technology, Vol. 11, Issue 2, Feb 2019 · DOI 10.1007/s41870-019-00282-1 (Scopus)",
+      "year": "2019"
+    },
+    {
+      "title": "A Novel Energy Efficient Resource Management System in Cloud Computing Environment",
+      "venue": "International Journal of Engineering and Technology, Vol. 7 (4.19), Oct 2018 (Scopus)",
+      "year": "2018"
+    },
+    {
+      "title": "Improving Overall Usage of Servers by Measuring Uneven Utilization of a Server and Allocating Applications Under Multidimensional Resource Constraints",
+      "venue": "IJCSE, Vol. 6, Issue 9, Sep 2018, IF 3.022 (UGC Approved)",
+      "year": "2018"
+    },
+    {
+      "title": "Use of Heterogeneous Key for Secure KNN Query over Encrypted Cloud Data",
+      "venue": "International Journal of Computer Engineering and Applications, Special Issue, Mar 2018 (UGC Approved)",
+      "year": "2018"
+    },
+    {
+      "title": "A Review on Resource Allocation and VM Scheduling Techniques and a Model for Efficient Resource Management in Cloud Computing Environment",
+      "venue": "IEEE Xplore, ICTBIG 2016 · DOI 10.1109/ICTBIG.2016.7892646 (Scopus)",
+      "year": "2016"
+    },
+    {
+      "title": "An Efficient Technique for Resource Management in Cloud Computing Environment",
+      "venue": "cPGCON 2017, Sandip Institute of Engineering, Nashik — Best Paper Award",
+      "year": "2017"
+    },
+    {
+      "title": "Group Data Searching and Sharing Using Key Aggregate Cryptosystem",
+      "venue": "ICGTSPICC 2016 · DOI 10.1109/ICGTSPICC.2016.7955291 (Scopus)",
+      "year": "2016"
+    },
+    {
+      "title": "A Survey on Resource Management in Cloud Computing Environment",
+      "venue": "WARSE — IJATCSE, Vol. 4, No. 4, Aug 2015 (Scopus, IF 3.980)",
+      "year": "2015"
+    },
+    {
+      "title": "Review on Energy Efficient Load Balancing Techniques for Secure and Reliable Cloud Ecosystem",
+      "venue": "IJARIIE, Vol. 2, Issue 1, 2016",
+      "year": "2016"
+    },
+    {
+      "title": "User Authentication Using Text and Color Based Graphical Password Scheme",
+      "venue": "IJMTER, Vol. 2, Issue 2, Feb 2015",
+      "year": "2015"
+    },
+    {
+      "title": "Minimizing Shoulder Surfing Attack Using Text and Color Based Graphical Password Scheme",
+      "venue": "IJERT, Vol. 3, Issue 2, Feb 2014",
+      "year": "2014"
+    },
+    {
+      "title": "Virtual Environments Provides Mammoth Security for Critical Server",
+      "venue": "IJEAT, Vol. 2, Issue 3, Feb 2013",
+      "year": "2013"
+    },
+    {
+      "title": "Graphical Password Authentication Scheme Based on Color Image Gallery",
+      "venue": "IJEIT, Vol. 2, Issue 4, Oct 2012",
+      "year": "2012"
+    },
+    {
+      "title": "Authentication System for Critical Server Using Three-Dimensional Virtual Environment",
+      "venue": "IJEIT, Vol. 2, Issue 1, Jul 2012",
+      "year": "2012"
+    },
+    {
+      "title": "Minimum Space and Huge Security in 3D Password Scheme",
+      "venue": "International Journal of Computer Applications, Vol. 29, No. 4, Sep 2011",
+      "year": "2011"
+    },
+    {
+      "title": "Reducing Space Complexity and Increasing Security in 3D Password Scheme",
+      "venue": "National Conference NCAC-2011, NMU Jalgaon",
+      "year": "2011"
+    },
+    {
+      "title": "Three-Dimensional Password for More Secure Authentication",
+      "venue": "International Conference GIT-2010, Sinhgad Institute of Management",
+      "year": "2010"
+    }
+  ],
+  "resourcePerson": [
+    {
+      "title": "Cloud Security and Compliance",
+      "venue": "AICTE–ATAL FDP, MET's Institute of Engineering, Nashik",
+      "date": "23 Dec 2025"
+    },
+    {
+      "title": "Edge Computing and Cloud Networking",
+      "venue": "AICTE–ATAL FDP, MET's Institute of Engineering, Nashik",
+      "date": "23 Dec 2025"
+    },
+    {
+      "title": "Machine Learning Fundamentals: Building Your AI Skills",
+      "venue": "AICTE–ATAL FDP, Sahyadri Valley Polytechnic, Rajuri, Pune",
+      "date": "17 Dec 2025"
+    },
+    {
+      "title": "AI-ML and Its Applications",
+      "venue": "AICTE ATAL FDP, Amrutvahini Polytechnic, Sangamner",
+      "date": "10 Sep 2025"
+    },
+    {
+      "title": "AI-Powered Education Platforms and Tools",
+      "venue": "FDP, Patil College of Engineering, Akurdi, Pune",
+      "date": "25 Aug 2025"
+    },
+    {
+      "title": "Fundamentals of Cloud Computing and Emerging Trends",
+      "venue": "AICTE ATAL FDP, Sahyadri Valley College of Engineering & Technology, Rajuri, Pune",
+      "date": "23 Sep 2024"
+    },
+    {
+      "title": "Cloud Security",
+      "venue": "DY Patil College of Engg., Akurdi",
+      "date": "27 Aug 2024"
+    },
+    {
+      "title": "Software Testing",
+      "venue": "Faculty orientation on STQA, RMD Sinhgad School of Engineering, Pune",
+      "date": "22 Aug 2022"
+    },
+    {
+      "title": "Pattern Recognition",
+      "venue": "Faculty orientation, KK Wagh Institute of Engg. & Research, Nashik",
+      "date": "5 Aug 2022"
+    },
+    {
+      "title": "Cloud Computing",
+      "venue": "MET Institute of Engineering, Nashik",
+      "date": "6 May 2022"
+    },
+    {
+      "title": "Google Cloud",
+      "venue": "One-week FDP, Zeal College of Engineering & Research, Pune",
+      "date": "22 Feb 2022"
+    },
+    {
+      "title": "Management Information System",
+      "venue": "Faculty orientation, Matoshri College of Engineering & Research Center, Nashik",
+      "date": "18 Feb 2022"
+    },
+    {
+      "title": "Cloud Computing",
+      "venue": "Faculty orientation, AVCOE, Sangamner",
+      "date": "11 Feb 2022"
+    }
+  ],
+  "reviewerRoles": [
+    {
+      "role": "Reviewer",
+      "venue": "International Conference on Emerging Technologies and Future Innovation (EFTI-2026), School of Engg. & Technology, DES Pune University",
+      "date": "12–14 Feb 2026"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "8th IEEE Pune Section International Conference (IEEE PUNECON 2025), SPPU & IEEE Pune Section",
+      "date": "12–15 Dec 2025"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "Cureus Journal of Computer Science (Springer Nature)",
+      "date": "19 Sep 2025"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity (iSSSC 2025), GIET University, Gunupur, Odisha",
+      "date": "6–8 Nov 2025"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "2nd International Conference on Business Intelligence, Computational Mathematics and Data Analytics (IBCD 2025), Dr. D. Y. Patil Institute of Technology, Pimpri, Pune",
+      "date": "26–27 Sep 2025"
+    },
+    {
+      "role": "Session Chair",
+      "venue": "International Conference on Emerging Trends in Engineering and Sciences (ICETES-2025), JIT Nashik",
+      "date": "7 Feb 2025"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "4th National Conference on Innovation in Engineering and Technology (NCIET 2024), AISSMS College of Engineering, Pune",
+      "date": "13 Aug 2024"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "1st International Conference MITADT SoCiCon, MIT ADT Pune",
+      "date": "25–27 Apr 2024"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "National Conference on Emerging Trends in Engineering and Sciences (NCETES-2024), JIT Nashik",
+      "date": "8–9 Feb 2024"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "2nd IEEE International Conference on Blockchain and Distributed System Security 2023, IEEE Pune Section",
+      "date": "6–8 Oct 2023"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "7th International Conference on Computing, Communication, Control and Automation, PCCOE Pune",
+      "date": "18–19 Aug 2023"
+    },
+    {
+      "role": "Reviewer",
+      "venue": "2021 IEEE 2nd International Conference TEMSMET, IEEE Conference #53515",
+      "date": "1–3 Dec 2021"
+    },
+    {
+      "role": "Reviewer & Session Chair",
+      "venue": "11th Post Graduate Conference for Computer Engineering Students (cPGCON-2022), MMCOE, Karvenagar, Pune",
+      "date": "21 May 2022"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "IEEE Transactions on Cloud Computing",
+      "date": "—"
+    },
+    {
+      "role": "Editorial Board Member",
+      "venue": "Blue Eyes Intelligence Engineering and Sciences Publication (Scopus indexed)",
+      "date": "2020–21"
+    },
+    {
+      "role": "Editorial Board Member",
+      "venue": "Lattice Science Publication and its journals",
+      "date": "—"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "Springer — International Journal of Information Technology",
+      "date": "—"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "Concurrency and Computation: Practice and Experience (Wiley)",
+      "date": "—"
+    },
+    {
+      "role": "Reviewer & Session Chair",
+      "venue": "10th Post Graduate Conference for Computer Engineering Students (cPGCON-2021), SKN COE Pune",
+      "date": "7–8 May 2021"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "cPGCON 2020, AVCOE Sangamner",
+      "date": "9–10 Jul 2020"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "cPGCON 2019, DYPIT Pune",
+      "date": "3–4 Apr 2019"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "cPGCON 2018, PCCOE Pune",
+      "date": "25–26 Mar 2016"
+    },
+    {
+      "role": "Session Chair",
+      "venue": "cPGCON 2015, MET IOE Nashik",
+      "date": "13–14 Mar 2015"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "cPGCON 2015, MET IOE Nashik",
+      "date": "13–14 Mar 2015"
+    },
+    {
+      "role": "External Reviewer",
+      "venue": "ICRTET 2014",
+      "date": "2014"
+    },
+    {
+      "role": "Program Committee Member",
+      "venue": "CCSEIT 2011, Manonmaniam Sundaranar University, Tirunelveli",
+      "date": "23–25 Sep 2011"
+    },
+    {
+      "role": "Editorial Member",
+      "venue": "IJCSES Journal",
+      "date": "—"
+    }
+  ],
+  "workshopsAttended": [
+    {
+      "title": "Emerging Trends in Technology and Innovation for Digital Transformation",
+      "venue": "5-day online FDP, Sanjivani College of Engineering, Kopargaon (SPPU)",
+      "date": "24–28 Nov 2025"
+    },
+    {
+      "title": "AI in Cyber Security: Securing Intelligent Systems against Evolving Threats",
+      "venue": "One-week FDP, MMCOE Karvenagar Pune with Cyber Secured India",
+      "date": "1–5 Dec 2025"
+    },
+    {
+      "title": "AI Tools",
+      "venue": "One-week FDP, Brainovision Solutions India with AICTE",
+      "date": "17–21 Feb 2025"
+    },
+    {
+      "title": "Innovative Tools for Educators: Generative AI and Advanced Excel Mastery",
+      "venue": "One-week FDP, GCOERC Nashik",
+      "date": "13–18 Jan 2025"
+    },
+    {
+      "title": "Next-Gen AI: Innovations in Machine Learning, Deep Learning and Generative Models",
+      "venue": "One-week FDP, MMIT Lohgaon, Pune",
+      "date": "6–11 Jan 2025"
+    },
+    {
+      "title": "AI for Sustainable Development",
+      "venue": "One-week FDP, IEEE VIIT Student Branch, Pune",
+      "date": "5–9 Aug 2024"
+    },
+    {
+      "title": "Recent Trends in Computing 4.0",
+      "venue": "One-week FDP, Computer Engg. Dept., VIIT Pune",
+      "date": "8–13 Jul 2024"
+    },
+    {
+      "title": "Artificial Intelligence and Generative Models",
+      "venue": "One-week online FDP, Vishwakarma Institute of Technology, Pune",
+      "date": "15–19 Jan 2024"
+    },
+    {
+      "title": "NEP 2020 Orientation & Sensitization (Malaviya Mission Teacher Training Programme)",
+      "venue": "UGC-MMTTC, Savitribai Phule Pune University",
+      "date": "15–29 Dec 2023"
+    },
+    {
+      "title": "Zero Trust Cloud Security",
+      "venue": "Six-day FDP, MIT-ADT Pune",
+      "date": "4–9 Sep 2023"
+    },
+    {
+      "title": "Education 4.0 in Higher Education",
+      "venue": "Five-day FDP, Vishwakarma Institute of Information Technology with CSI Pune",
+      "date": "31 Jul – 4 Aug 2023"
+    },
+    {
+      "title": "Deep Learning",
+      "venue": "Five-day FDP, Ajinkya D. Y. Patil School of Engineering, Pune",
+      "date": "23–28 Jan 2023"
+    },
+    {
+      "title": "Quantum Computing",
+      "venue": "Five-day ATAL FDP, MET-BKC Nashik",
+      "date": "3–7 Jan 2022"
+    },
+    {
+      "title": "Application of Machine Learning",
+      "venue": "Five-day ATAL FDP, Rajiv Gandhi University",
+      "date": "13–17 Sep 2021"
+    },
+    {
+      "title": "Distributed Systems",
+      "venue": "FOP, PICT Pune",
+      "date": "21 Aug 2021"
+    },
+    {
+      "title": "Innovation Ambassador Training Program (Foundation Level)",
+      "venue": "MoE Innovation Cell & AICTE, 30 hours",
+      "date": "2021"
+    },
+    {
+      "title": "Software Testing: Emerging Trends",
+      "venue": "ATAL FDP, Manipal University Jaipur",
+      "date": "26–30 Jul 2021"
+    },
+    {
+      "title": "Social Media Analytics & Cloud",
+      "venue": "Five-day state-level online FDP, Dept. of IT, VIIT Pune",
+      "date": "26–30 Apr 2021"
+    },
+    {
+      "title": "Information Security and Digital Forensics",
+      "venue": "Short Term Training Program, Army Institute of Technology, Pune (AICTE)",
+      "date": "14–19 Dec 2020"
+    },
+    {
+      "title": "Blockchain Technology and Crypto Currency",
+      "venue": "One-week AICTE STTP, Sanjivani College of Engineering, Kopargaon",
+      "date": "2–7 Nov 2020"
+    },
+    {
+      "title": "Future of Communication Network",
+      "venue": "Webinar, Dept. of IT, AVCOE",
+      "date": "23 Oct 2020"
+    },
+    {
+      "title": "Boss Linux – Ubuntu Operating System",
+      "venue": "One-week FDP",
+      "date": "15–21 Apr 2020"
+    },
+    {
+      "title": "JAVA",
+      "venue": "One-week FDP",
+      "date": "5–13 Apr 2020"
+    },
+    {
+      "title": "Cloud Computing",
+      "venue": "8-week NPTEL FDP",
+      "date": "Aug–Oct 2019"
+    },
+    {
+      "title": "Network Security",
+      "venue": "Two-day state-level expert lecture series, AVCOE Sangamner",
+      "date": "17–18 Mar 2016"
+    },
+    {
+      "title": "Techniques of Teaching",
+      "venue": "One-day workshop, AVCOE Sangamner",
+      "date": "25 Jul 2015"
+    },
+    {
+      "title": "CUDA & OpenMP",
+      "venue": "Two-day workshop, Sinhgad-Narhe College of Engineering",
+      "date": "15–16 Dec 2014"
+    },
+    {
+      "title": "Computer Networking",
+      "venue": "One-week workshop, IIT Mumbai",
+      "date": "5–9 May 2014"
+    },
+    {
+      "title": "Research Methodology",
+      "venue": "Two-day state-level workshop, KKW College of Engineering, Nashik",
+      "date": "23–24 Aug 2013"
+    },
+    {
+      "title": "Teaching Methodology",
+      "venue": "One-day workshop, AVCOE Sangamner",
+      "date": "29 Dec 2012"
+    },
+    {
+      "title": "Intellectual Property and Patent Lifecycle Management",
+      "venue": "One-day workshop, AVCOE Sangamner",
+      "date": "21 Jan 2012"
+    },
+    {
+      "title": "CCNA",
+      "venue": "Training program, AVCOE Sangamner",
+      "date": "27 Aug – 30 Sep 2011"
+    },
+    {
+      "title": "Microsoft Technology Associate",
+      "venue": "Two-day workshop, AVCOE Sangamner",
+      "date": "28–29 Aug 2011"
+    },
+    {
+      "title": "Multimedia and E-learning",
+      "venue": "Two-day state-level workshop, KKW College of Engineering, Nashik",
+      "date": "9–10 Feb 2007"
+    }
+  ],
+  "workshopsOrganized": [
+    {
+      "title": "DevOps Accelerator: A Hands-On Journey Through Tools and Techniques",
+      "detail": "Resource persons: Mr. Ashok Pomnar & Mr. Santosh Ugale, ESDS S/W · 40 participants",
+      "date": "24–25 Feb 2024"
+    },
+    {
+      "title": "DevOps & Career Opportunities in DevOps",
+      "detail": "Resource person: Mr. Ashok Pomnar, ESDS S/W Ltd. Nashik · 80 participants",
+      "date": "18 Oct 2022"
+    },
+    {
+      "title": "Dockers and Virtualization",
+      "detail": "Online webinar · Resource person: Mr. Sagar Mohalkar, Harman International Pune · 136 participants",
+      "date": "15 May 2021"
+    },
+    {
+      "title": "Cloud Computing",
+      "detail": "FDP with 6 resource persons incl. Dr. S. K. Sonkar · 218 participants",
+      "date": "11 Feb 2022"
+    },
+    {
+      "title": "Protection of Research through Intellectual Property Rights",
+      "detail": "Online webinar · Resource person: Adv. Swapnil Gawande · 56 participants",
+      "date": "26 Jul 2020"
+    },
+    {
+      "title": "Startup & Intellectual Property Rights Awareness",
+      "detail": "Online webinar · Resource person: Mr. Abhijit Bhand, Kanadlab Nashik · 183 participants",
+      "date": "26 Sep 2020"
+    },
+    {
+      "title": "AWS Cloud",
+      "detail": "ESDS Cloud Computing Excellence Center · Resource person: Mr. Sagar Mohalkar · 77 participants",
+      "date": "6 May 2021"
+    },
+    {
+      "title": "Container as a Service Using Docker Technology",
+      "detail": "ESDS Cloud Computing Excellence Center · 877 participants",
+      "date": "8 May 2021"
+    },
+    {
+      "title": "Machine Intelligence",
+      "detail": "Non-credit course for M.E. Computer Engg. students · Resource person: Mr. Avinash Erande, TCS Pune · 16 participants",
+      "date": "15 May 2021"
+    },
+    {
+      "title": "Future Trends in Cloud Computing",
+      "detail": "ESDS Cloud Computing Excellence Center · Resource person: Mr. Rahul Chaudhari · 77 participants",
+      "date": "31 May 2021"
+    },
+    {
+      "title": "Introduction to Software Testing",
+      "detail": "Webinar",
+      "date": "13 May 2020"
+    },
+    {
+      "title": "Cloud Computing",
+      "detail": "Two-day workshop",
+      "date": "22–23 Feb 2019"
+    },
+    {
+      "title": "Cloud Security",
+      "detail": "One-day workshop",
+      "date": "8 Sep 2018"
+    },
+    {
+      "title": "Cloud Computing",
+      "detail": "Two-day workshop",
+      "date": "16–17 Feb 2018"
+    },
+    {
+      "title": "GPUs for Accelerating Analytics and Machine Learning",
+      "detail": "NVIDIA webinar",
+      "date": "14 Sep 2017"
+    },
+    {
+      "title": "Soft Computing",
+      "detail": "Expert lecture",
+      "date": "24 Oct 2016"
+    },
+    {
+      "title": "How to Write a PG Dissertation Report",
+      "detail": "Expert lecture",
+      "date": "1 Oct 2016"
+    },
+    {
+      "title": "Graphics for All: Accelerate XenDesktop and XenApp with NVIDIA Grid",
+      "detail": "NVIDIA webinar",
+      "date": "25 Jul 2016"
+    },
+    {
+      "title": "CUDA: A Parallel Programming Approach",
+      "detail": "Two-day FDP",
+      "date": "25–26 Apr 2015"
+    },
+    {
+      "title": "Computer Networking",
+      "detail": "One-week workshop with IIT Mumbai",
+      "date": "30 Jun – 5 Jul 2014"
+    },
+    {
+      "title": "Hadoop",
+      "detail": "One-day workshop with Prygma Info. Systems, Pune",
+      "date": "21 Sep 2014"
+    },
+    {
+      "title": "iPhone Application Development",
+      "detail": "One-day workshop with Spark Systems, Pune",
+      "date": "30 Aug 2013"
+    },
+    {
+      "title": "Software Testing & Quality Assurance",
+      "detail": "One-day training with Infosys Pune",
+      "date": "11 Mar 2013"
+    }
+  ]
+}
+</script>
+
+<script>
+const DATA = JSON.parse(document.getElementById('site-data').textContent);
+
+/* ---------------- helpers ---------------- */
+function el(tag, cls, html){
+  const e = document.createElement(tag);
+  if(cls) e.className = cls;
+  if(html !== undefined) e.innerHTML = html;
+  return e;
+}
+function esc(s){ return (s===undefined||s===null) ? '' : s; }
+
+/* ---------------- hero ---------------- */
+document.getElementById('p-name').textContent = DATA.person.name;
+document.getElementById('p-role').textContent = DATA.person.role;
+document.getElementById('p-institute').textContent = DATA.person.institute + ' — ' + DATA.person.location;
+document.getElementById('p-objective').textContent = DATA.person.objective;
+document.getElementById('f-name').textContent = DATA.person.name;
+document.getElementById('f-role').textContent = DATA.person.role;
+document.getElementById('f-contact').textContent = DATA.person.email + '  ·  ' + DATA.person.phone;
+
+const contactRow = document.getElementById('p-contact');
+contactRow.innerHTML = `
+  <a href="mailto:${DATA.person.email}">${DATA.person.email}</a>
+  <span>${DATA.person.phone}</span>
+  <span>${DATA.person.location}</span>
+`;
+
+const statLedger = document.getElementById('p-stats');
+DATA.stats.forEach(s=>{
+  const d = el('div','stat', `<span class="n">${esc(s.n)}</span><span class="l">${esc(s.label)}</span>`);
+  statLedger.appendChild(d);
+});
+
+/* ---------------- section registry ---------------- */
+const SECTIONS = [];
+function addSection(id, label, title, sub, buildFn){
+  SECTIONS.push({id, label});
+  const sec = el('section','exhibit reveal');
+  sec.id = id;
+  const head = el('div','exhibit-head', `
+    <span class="exhibit-label">${label}</span>
+    <h2 class="exhibit-title">${title}</h2>
+    ${sub ? `<p class="exhibit-sub">${sub}</p>` : ''}
+  `);
+  sec.appendChild(head);
+  const body = el('div','exhibit-body');
+  sec.appendChild(body);
+  document.getElementById('main').appendChild(sec);
+  buildFn(body);
+}
+
+/* list with show-more */
+function buildEntryList(container, items, renderItem, limit){
+  limit = limit || 6;
+  const ul = el('ul','entry-list');
+  items.forEach((item, i)=>{
+    const li = el('li','entry' + (i>=limit ? ' hidden-item' : ''));
+    li.innerHTML = renderItem(item);
+    ul.appendChild(li);
+  });
+  container.appendChild(ul);
+  if(items.length > limit){
+    const btn = el('button','show-more', `<span class="txt">Show all ${items.length}</span><span class="arrow">▾</span>`);
+    btn.addEventListener('click', ()=>{
+      const hidden = ul.querySelectorAll('.hidden-item');
+      const isOpen = btn.classList.toggle('open');
+      hidden.forEach(h=> h.style.display = isOpen ? '' : 'none');
+      btn.querySelector('.txt').textContent = isOpen ? 'Show fewer' : `Show all ${items.length}`;
+    });
+    container.appendChild(btn);
+  }
+  return ul;
+}
+
+function buildSearchableList(container, items, renderItem, placeholder){
+  const box = el('div','search-box', `
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+  `);
+  const input = document.createElement('input');
+  input.type = 'text';
+  input.placeholder = placeholder || 'Filter…';
+  box.appendChild(input);
+  container.appendChild(box);
+
+  const ul = el('ul','entry-list');
+  const lis = items.map(item=>{
+    const li = el('li','entry');
+    li.innerHTML = renderItem(item);
+    li._search = JSON.stringify(item).toLowerCase();
+    ul.appendChild(li);
+    return li;
+  });
+  container.appendChild(ul);
+
+  const noRes = el('p','no-results hidden-item', 'No entries match your search.');
+  container.appendChild(noRes);
+
+  const LIMIT = 8;
+  let expanded = false;
+  function applyView(){
+    const q = input.value.trim().toLowerCase();
+    let visible = 0;
+    lis.forEach((li, i)=>{
+      const matches = !q || li._search.includes(q);
+      let show = matches && (q ? true : (expanded || i < LIMIT));
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noRes.classList.toggle('hidden-item', visible !== 0);
+    moreBtn.style.display = q ? 'none' : (items.length > LIMIT ? 'inline-flex' : 'none');
+  }
+  const moreBtn = el('button','show-more', `<span class="txt">Show all ${items.length}</span><span class="arrow">▾</span>`);
+  moreBtn.addEventListener('click', ()=>{
+    expanded = !expanded;
+    moreBtn.classList.toggle('open', expanded);
+    moreBtn.querySelector('.txt').textContent = expanded ? 'Show fewer' : `Show all ${items.length}`;
+    applyView();
+  });
+  container.appendChild(moreBtn);
+  input.addEventListener('input', applyView);
+  applyView();
+}
+
+/* ---------------- 01 Profile ---------------- */
+addSection('profile','§ 01','Profile', 'Objective and current appointment.', body=>{
+  body.appendChild(el('ul','plain-list', `
+    <li><strong>${esc(DATA.person.role)}</strong>, ${esc(DATA.person.institute)}</li>
+    <li>${esc(DATA.person.objective)}</li>
+  `));
+});
+
+/* ---------------- 02 Education ---------------- */
+addSection('education','§ 02','Education', null, body=>{
+  const table = el('table','ledger-table');
+  table.innerHTML = `
+    <thead><tr>
+      <th class="num">No.</th><th>Qualification</th><th>University / Board</th>
+      <th class="num">Year</th><th class="num">Marks</th><th>Class</th>
+    </tr></thead>
+  `;
+  const tbody = document.createElement('tbody');
+  DATA.education.forEach(r=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td class="num">${esc(r.no)}</td>
+      <td class="q">${esc(r.qualification)}</td>
+      <td>${esc(r.university)}</td>
+      <td class="num">${esc(r.year)}</td>
+      <td class="num">${esc(r.marks)}</td>
+      <td>${esc(r.cls)}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  body.appendChild(table);
+  const rec = el('ul','plain-list', DATA.recognitions.map(r=>`<li>${esc(r)}</li>`).join(''));
+  rec.style.marginTop = '22px';
+  body.appendChild(rec);
+});
+
+/* ---------------- 03 Experience ---------------- */
+addSection('experience','§ 03','Professional Experience', 'Twenty years across four appointments.', body=>{
+  const table = el('table','ledger-table');
+  table.innerHTML = `
+    <thead><tr>
+      <th>Employer</th><th>Post Held</th><th>Period</th><th>Approval</th>
+    </tr></thead>
+  `;
+  const tbody = document.createElement('tbody');
+  DATA.experience.forEach(r=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td class="q">${esc(r.employer)}</td>
+      <td>${esc(r.post)}</td>
+      <td class="num">${esc(r.period)}</td>
+      <td>${esc(r.approval)}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  body.appendChild(table);
+});
+
+/* ---------------- 04 Teaching ---------------- */
+addSection('teaching','§ 04','Teaching & Domain Areas', null, body=>{
+  const wrap = el('div');
+  wrap.innerHTML = `<p style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lo-mute);margin:0 0 10px;">Research Domains</p>`;
+  body.appendChild(wrap);
+  body.appendChild(el('div','chips', DATA.domainAreas.map(d=>`<span class="chip">${esc(d)}</span>`).join('')));
+
+  const pgTitle = el('p', null, 'Subjects Taught — PG');
+  pgTitle.style.cssText = 'font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lo-mute);margin:26px 0 10px;';
+  body.appendChild(pgTitle);
+  body.appendChild(el('div','chips', DATA.subjectsPG.map(d=>`<span class="chip">${esc(d)}</span>`).join('')));
+
+  const ugTitle = el('p', null, 'Subjects Taught — UG');
+  ugTitle.style.cssText = 'font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lo-mute);margin:26px 0 10px;';
+  body.appendChild(ugTitle);
+  body.appendChild(el('div','chips', DATA.subjectsUG.map(d=>`<span class="chip">${esc(d)}</span>`).join('')));
+});
+
+/* ---------------- 05 Achievements & Patents ---------------- */
+addSection('achievements','§ 05','Achievements & Patents', null, body=>{
+  const grid = el('div','card-grid');
+  DATA.achievements.forEach(a=>{
+    const c = el('div','card', `
+      <span class="tag">${esc(a.tag)}</span>
+      <p class="ct">${esc(a.title)}</p>
+      <p class="cm">${esc(a.meta)}</p>
+    `);
+    grid.appendChild(c);
+  });
+  body.appendChild(grid);
+});
+
+/* ---------------- 06 Books ---------------- */
+addSection('books','§ 06','Books Published', null, body=>{
+  const grid = el('div','card-grid');
+  DATA.booksPublished.forEach(a=>{
+    const c = el('div','card', `<p class="ct">${esc(a.title)}</p><p class="cm">${esc(a.meta)}</p>`);
+    grid.appendChild(c);
+  });
+  body.appendChild(grid);
+});
+
+/* ---------------- 07 Publications ---------------- */
+addSection('publications','§ 07','Papers & Publications', 'Search across ' + DATA.publications.length + ' journal, conference and Scopus-indexed papers.', body=>{
+  buildSearchableList(body, DATA.publications, p=>`
+    <div class="entry-date">${esc(p.year)}</div>
+    <div><p class="entry-title">${esc(p.title)}</p><p class="entry-venue">${esc(p.venue)}</p></div>
+  `, 'Search publications by title, journal or keyword…');
+});
+
+/* ---------------- 08 Resource person ---------------- */
+addSection('talks','§ 08','Invited Talks & Resource Person', null, body=>{
+  buildEntryList(body, DATA.resourcePerson, t=>`
+    <div class="entry-date">${esc(t.date)}</div>
+    <div><p class="entry-title">${esc(t.title)}</p><p class="entry-venue">${esc(t.venue)}</p></div>
+  `, 6);
+});
+
+/* ---------------- 09 Reviewer / session chair ---------------- */
+addSection('reviewer','§ 09','Reviewer & Session Chair Roles', 'Search across ' + DATA.reviewerRoles.length + ' journal and conference roles.', body=>{
+  buildSearchableList(body, DATA.reviewerRoles, r=>`
+    <div class="entry-date">${esc(r.date)}</div>
+    <div><span class="entry-role">${esc(r.role)}</span><p class="entry-venue">${esc(r.venue)}</p></div>
+  `, 'Search by conference, journal or role…');
+});
+
+/* ---------------- 10 Workshops attended ---------------- */
+addSection('attended','§ 10','Workshops, FDPs & Trainings Attended', 'Search across ' + DATA.workshopsAttended.length + ' programmes.', body=>{
+  buildSearchableList(body, DATA.workshopsAttended, w=>`
+    <div class="entry-date">${esc(w.date)}</div>
+    <div><p class="entry-title">${esc(w.title)}</p><p class="entry-venue">${esc(w.venue)}</p></div>
+  `, 'Search workshops and FDPs…');
+});
+
+/* ---------------- 11 Workshops organized ---------------- */
+addSection('organized','§ 11','Workshops & Webinars Organized', null, body=>{
+  buildEntryList(body, DATA.workshopsOrganized, w=>`
+    <div class="entry-date">${esc(w.date)}</div>
+    <div><p class="entry-title">${esc(w.title)}</p><p class="entry-venue">${esc(w.detail)}</p></div>
+  `, 6);
+});
+
+/* ---------------- 12 Service ---------------- */
+addSection('service','§ 12','Professional Bodies, Syllabus & Responsibilities', null, body=>{
+  const t1 = el('p', null, 'Professional Bodies'); t1.style.cssText='font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lo-mute);margin:0 0 10px;';
+  body.appendChild(t1);
+  body.appendChild(el('ul','plain-list', DATA.professionalBodies.map(x=>`<li>${esc(x)}</li>`).join('')));
+
+  const t2 = el('p', null, 'SPPU Syllabus-Setting Responsibilities'); t2.style.cssText='font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lo-mute);margin:26px 0 10px;';
+  body.appendChild(t2);
+  body.appendChild(el('ul','plain-list', DATA.syllabusRoles.map(x=>`<li>${esc(x)}</li>`).join('')));
+
+  const t3 = el('p', null, 'Institutional Responsibilities'); t3.style.cssText='font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-lo-mute);margin:26px 0 10px;';
+  body.appendChild(t3);
+  body.appendChild(el('div','chips', DATA.responsibilities.map(x=>`<span class="chip">${esc(x)}</span>`).join('')));
+});
+
+/* ---------------- build nav + docket ---------------- */
+const topnav = document.getElementById('topnav');
+const docket = document.getElementById('docket');
+SECTIONS.forEach(s=>{
+  const a1 = el('a', null, s.label.replace('§ ',''));
+  a1.href = '#' + s.id;
+  topnav.appendChild(a1);
+
+  const li = document.createElement('li');
+  const a2 = el('a', null, `<span class="num">${s.label}</span>${document.getElementById(s.id).querySelector('.exhibit-title').textContent}`);
+  a2.href = '#' + s.id;
+  a2.dataset.target = s.id;
+  li.appendChild(a2);
+  docket.appendChild(li);
+});
+
+/* mobile section toggle */
+document.getElementById('navToggle').addEventListener('click', ()=>{
+  document.getElementById('sidebar').scrollIntoView({behavior:'smooth', block:'start'});
+});
+
+/* scroll spy */
+const docketLinks = Array.from(document.querySelectorAll('#docket a'));
+const spySections = SECTIONS.map(s=>document.getElementById(s.id));
+function onScroll(){
+  let current = spySections[0];
+  const y = window.scrollY + 120;
+  spySections.forEach(sec=>{ if(sec.offsetTop <= y) current = sec; });
+  docketLinks.forEach(a=> a.classList.toggle('active', a.dataset.target === current.id));
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+/* reveal on scroll */
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+}, {threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+</script>
+</body>
+</html>
