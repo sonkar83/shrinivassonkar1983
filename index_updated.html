@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic portfolio and curriculum vitae of Dr. Shrinivas K. Sonkar, Computer Engineering, Amrutvahini College of Engineering, Sangamner.">
+<meta name="author" content="Dr. Shrinivas K. Sonkar">
+<title>Dr. Shrinivas K. Sonkar | Academic Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#10243e;
+  --navy2:#17395f;
+  --gold:#c79a45;
+  --gold2:#e1bd72;
+  --paper:#f7f8fa;
+  --card:#ffffff;
+  --ink:#17202b;
+  --muted:#637083;
+  --line:#dfe4ea;
+  --soft:#eef3f8;
+  --white:#fff;
+  --shadow:0 12px 35px rgba(16,36,62,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"DM Sans",Arial,sans-serif;line-height:1.65;
+}
+a{color:inherit}
+.container{width:min(1180px,calc(100% - 40px));margin:auto}
+.topbar{
+  position:sticky;top:0;z-index:100;background:rgba(16,36,62,.96);
+  backdrop-filter:blur(12px);box-shadow:0 2px 18px rgba(0,0,0,.12)
+}
+.nav{
+  min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px
+}
+.logo{color:white;text-decoration:none;font-weight:700;letter-spacing:.04em}
+.logo span{color:var(--gold2)}
+.navlinks{display:flex;gap:22px;align-items:center}
+.navlinks a{color:#dce5ef;text-decoration:none;font-size:13px;font-weight:600}
+.navlinks a:hover{color:var(--gold2)}
+.menu{display:none;background:none;border:1px solid #52657c;color:white;padding:8px 12px;border-radius:8px}
+
+.hero{
+  color:white;background:
+  radial-gradient(circle at 80% 10%,rgba(225,189,114,.18),transparent 30%),
+  linear-gradient(135deg,var(--navy),var(--navy2));
+  padding:72px 0 58px
+}
+.hero-grid{display:grid;grid-template-columns:1.45fr .55fr;gap:50px;align-items:center}
+.kicker{color:var(--gold2);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1{font-family:"Playfair Display",serif;font-size:clamp(42px,6vw,72px);line-height:1.05;margin:12px 0 18px}
+.hero h2{font-size:20px;margin:0 0 8px;color:#edf3f9;font-weight:600}
+.hero p{color:#c8d4e0;max-width:760px}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.contact a,.contact span{
+  border:1px solid rgba(255,255,255,.18);padding:8px 12px;border-radius:999px;
+  color:#eef4f9;text-decoration:none;font-size:13px;background:rgba(255,255,255,.05)
+}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-block;text-decoration:none;padding:11px 17px;border-radius:9px;
+  font-weight:700;font-size:13px;border:1px solid var(--gold)
+}
+.btn.primary{background:var(--gold);color:#13263d}
+.btn.secondary{color:white;border-color:rgba(255,255,255,.35)}
+.profile{
+  width:min(260px,100%);aspect-ratio:1/1;margin:auto;border-radius:50%;
+  object-fit:cover;border:7px solid rgba(255,255,255,.15);box-shadow:0 18px 50px rgba(0,0,0,.25)
+}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);margin-top:46px;border-top:1px solid rgba(255,255,255,.18)}
+.stat{padding:20px 14px;border-right:1px solid rgba(255,255,255,.15)}
+.stat:last-child{border:0}.stat b{display:block;font:600 30px "Playfair Display",serif;color:var(--gold2)}
+.stat small{color:#b9c7d5;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+
+.main{display:grid;grid-template-columns:220px 1fr;gap:55px;padding:60px 0 90px}
+.sidebar{position:sticky;top:92px;height:max-content}
+.sidebar h3{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.sidebar a{display:block;text-decoration:none;padding:8px 12px;border-left:2px solid transparent;color:var(--muted);font-size:13px}
+.sidebar a:hover{color:var(--navy);border-color:var(--gold)}
+section{scroll-margin-top:90px;margin-bottom:66px}
+.section-head{margin-bottom:24px}
+.eyebrow{color:var(--gold);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.13em}
+h2.section-title{font:600 34px/1.2 "Playfair Display",serif;margin:6px 0}
+.section-sub{color:var(--muted);margin:0;max-width:760px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);padding:24px
+}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:white}
+th{text-align:left;background:var(--soft);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+th,td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+td{font-size:14px}
+.badges{display:flex;flex-wrap:wrap;gap:9px}
+.badge{background:var(--soft);border:1px solid #dbe4ed;padding:8px 12px;border-radius:999px;font-size:13px}
+.timeline{border-left:2px solid #dce3ea;padding-left:22px}
+.item{position:relative;margin-bottom:24px}
+.item:before{content:"";position:absolute;left:-29px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.item h3{margin:0 0 4px;font-size:16px}
+.item .meta{color:var(--gold);font-size:12px;font-weight:700}
+.item p{margin:5px 0;color:var(--muted);font-size:14px}
+.pub{padding:18px 0;border-bottom:1px solid var(--line)}
+.pub:last-child{border-bottom:0}
+.pub .year{color:var(--gold);font-size:12px;font-weight:700}
+.pub h3{margin:4px 0;font-size:15px}
+.pub p{margin:0;color:var(--muted);font-size:13px}
+.award{padding:18px;border:1px solid var(--line);border-radius:12px;background:white}
+.award .tag{color:var(--gold);font-size:11px;font-weight:700;text-transform:uppercase}
+.award h3{font-size:15px;margin:6px 0}
+.award p{font-size:13px;color:var(--muted);margin:0}
+footer{background:var(--navy);color:#bdc9d6;padding:42px 0}
+footer h2{font-family:"Playfair Display",serif;color:white;margin:0}
+footer a{color:var(--gold2);text-decoration:none}
+.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{font-size:12px;color:#8392a3}
+
+@media(max-width:980px){
+  .navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy);padding:15px 20px;flex-direction:column;align-items:flex-start}
+  .navlinks.open{display:flex}.menu{display:block}
+  .hero-grid{grid-template-columns:1fr}.profile{width:190px;order:-1}
+  .stats{grid-template-columns:repeat(3,1fr)}.stat:nth-child(3){border-right:0}
+  .main{grid-template-columns:1fr}.sidebar{position:static}
+  .sidebar nav{display:flex;flex-wrap:wrap;gap:5px}.sidebar a{border:1px solid var(--line);border-radius:8px}
+}
+@media(max-width:650px){
+  .container{width:min(100% - 28px,1180px)}
+  .hero{padding:50px 0 40px}.stats{grid-template-columns:repeat(2,1fr)}
+  .stat{border-bottom:1px solid rgba(255,255,255,.15)}
+  .grid2,.grid3{grid-template-columns:1fr}
+  h2.section-title{font-size:29px}
+}
+</style>
+</head>
+
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="logo" href="#home">S.K. <span>SONKAR</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button>
+  </div>
+</header>
+
+<header class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">Academic Portfolio · Computer Engineering</div>
+        <h1>Dr. Shrinivas K. Sonkar</h1>
+        <h2>Head &amp; Associate Professor, Department of Computer Engineering</h2>
+        <p>Amrutvahini College of Engineering, Sangamner · Maharashtra, India</p>
+        <div class="contact">
+          <a href="mailto:sonkar83@gmail.com">sonkar83@gmail.com</a>
+          <a href="tel:+919970061302">+91 99700 61302</a>
+          <span>Ahmednagar – 422608, Maharashtra</span>
+        </div>
+        <p>Teaching, research, academic leadership and technology-driven problem solving with interests spanning Artificial Intelligence, Machine Learning, Cloud Computing, Software Testing and Network Security.</p>
+        <div class="actions">
+          <a class="btn primary" href="#publications">View Publications</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div>
+        <img class="profile" src="photo.jpg" alt="Dr. Shrinivas K. Sonkar">
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>20+</b><small>Years in Academia</small></div>
+      <div class="stat"><b>30+</b><small>Papers Published</small></div>
+      <div class="stat"><b>2</b><small>Patents Granted</small></div>
+      <div class="stat"><b>25+</b><small>Reviewer / Chair Roles</small></div>
+      <div class="stat"><b>30+</b><small>FDPs Attended</small></div>
+      <div class="stat"><b>18</b><small>Workshops Organized</small></div>
+    </div>
+  </div>
+</header>
+
+<div class="container main">
+<aside class="sidebar">
+  <h3>Quick Navigation</h3>
+  <nav>
+    <a href="#about">01 · About</a><a href="#education">02 · Education</a><a href="#experience">03 · Experience</a>
+    <a href="#research">04 · Research</a><a href="#teaching">05 · Teaching</a><a href="#publications">06 · Publications</a>
+    <a href="#patents">07 · Patents</a><a href="#achievements">08 · Achievements</a><a href="#books">09 · Books</a><a href="#contact">10 · Contact</a>
+  </nav>
+</aside>
+
+<main>
+<section id="about">
+  <div class="section-head"><div class="eyebrow">01 · Profile</div><h2 class="section-title">About Me</h2></div>
+  <div class="card">
+    <p>I am a Computer Engineering academician and researcher serving as Head &amp; Associate Professor at Amrutvahini College of Engineering, Sangamner. My academic work combines teaching, research guidance, technology initiatives and departmental leadership.</p>
+    <div class="badges">
+      <span class="badge">Artificial Intelligence</span><span class="badge">Machine Learning</span><span class="badge">Cloud Computing</span>
+      <span class="badge">Software Testing</span><span class="badge">Parallel &amp; Distributed Computing</span><span class="badge">Network Security</span>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-head"><div class="eyebrow">02 · Academic Formation</div><h2 class="section-title">Education</h2></div>
+  <div class="card table-wrap">
+  <table>
+    <thead><tr><th>Qualification</th><th>University / Institute</th><th>Year</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Ph.D. – Computer Engineering</strong></td><td>Savitribai Phule Pune University</td><td>2020</td><td>Awarded</td></tr>
+      <tr><td><strong>M.E. – Computer Science &amp; Engineering</strong></td><td>MGM's College of Engineering, Nanded</td><td>2010</td><td>62.00% · First Class</td></tr>
+      <tr><td><strong>B.E. – Computer Science &amp; Engineering</strong></td><td>S.G.G.S. Institute of Engg. &amp; Tech., Nanded (SRTM University)</td><td>2005</td><td>63.66% · First Class</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-head"><div class="eyebrow">03 · Career</div><h2 class="section-title">Professional Experience</h2></div>
+  <div class="card timeline">
+    <div class="item"><div class="meta">17 Feb 2024 – Present</div><h3>Associate Professor · Amrutvahini College of Engineering, Sangamner</h3><p>Full Time Regular · Head, Department of Computer Engineering</p></div>
+    <div class="item"><div class="meta">23 Jul 2010 – 16 Feb 2024</div><h3>Assistant Professor · Amrutvahini College of Engineering, Sangamner</h3><p>Full Time Regular</p></div>
+    <div class="item"><div class="meta">24 Jul 2006 – 22 Jul 2010</div><h3>Lecturer · S.R.E.S. College of Engineering, Kopargaon</h3><p>Full Time Regular</p></div>
+    <div class="item"><div class="meta">11 Jul 2005 – 23 Jul 2006</div><h3>Lecturer · Vijay Engineering College, Nizamabad, Andhra Pradesh</h3><p>Ad-Hoc</p></div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="section-head"><div class="eyebrow">04 · Research</div><h2 class="section-title">Research Interests</h2><p class="section-sub">Current and established research domains.</p></div>
+  <div class="grid2">
+    <div class="card"><h3>Core Research Areas</h3><div class="badges">
+      <span class="badge">Artificial Intelligence</span><span class="badge">Machine Learning</span><span class="badge">Cloud Computing</span>
+      <span class="badge">Software Testing</span><span class="badge">Network Security</span><span class="badge">Parallel &amp; Distributed Computing</span>
+    </div></div>
+    <div class="card"><h3>Recognitions</h3>
+      <p>Recognized PG Teacher, University of Pune — Ref. No. BUTR/Engg./27/813.</p>
+      <p>Recognized Ph.D. Guide, University of Pune — Ref. No. BOD/Sci. &amp; Tech./18/335, dated 04/10/2022.</p>
+    </div>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="section-head"><div class="eyebrow">05 · Teaching</div><h2 class="section-title">Teaching &amp; Academic Leadership</h2></div>
+  <div class="grid2">
+    <div class="card"><h3>UG Courses</h3><div class="badges">
+      <span class="badge">Artificial Intelligence</span><span class="badge">Software Testing &amp; QA</span><span class="badge">Cloud Computing</span>
+      <span class="badge">Distributed Systems</span><span class="badge">Information &amp; Cyber Security</span><span class="badge">Computer Networks</span>
+      <span class="badge">Theory of Computation</span><span class="badge">Discrete Structures</span><span class="badge">MIS</span>
+    </div></div>
+    <div class="card"><h3>PG Courses</h3><div class="badges">
+      <span class="badge">Machine Learning</span><span class="badge">Cloud Security</span><span class="badge">Business Intelligence &amp; Data Mining</span>
+      <span class="badge">Information &amp; Network Security</span><span class="badge">Network Programming</span><span class="badge">Information Retrieval &amp; Web Mining</span>
+    </div></div>
+  </div>
+  <div class="card" style="margin-top:18px"><h3>Academic Responsibilities</h3><div class="badges">
+    <span class="badge">Head, Computer Engineering Department</span><span class="badge">ATAL Ranking Coordinator</span>
+    <span class="badge">SPOC, SWAYAM / NPTEL</span><span class="badge">Departmental PG Coordinator</span>
+    <span class="badge">ESDS Cloud Computing Excellence Center</span><span class="badge">AWS Cloud Computing Excellence Center</span>
+    <span class="badge">NVIDIA GPU Education Center</span><span class="badge">Chairman, Central Library</span><span class="badge">Member, R&amp;D Cell</span>
+  </div></div>
+</section>
+
+<section id="publications">
+  <div class="section-head"><div class="eyebrow">06 · Research Output</div><h2 class="section-title">Selected Publications</h2><p class="section-sub">Selected publications from the current CV. The full publication list can be expanded as additional entries are added.</p></div>
+  <div class="card">
+    <div class="pub"><span class="year">2025</span><h3>An Overview, Significance, and Uses of Blockchain Technology</h3><p>ICIA-MET'25, MET's Institute of Engineering, Nashik · 8–10 Apr 2025 · UGC Care</p></div>
+    <div class="pub"><span class="year">2024</span><h3>Cloud-Ed: E-Learning Platform Using Smart Classroom Systems</h3><p>Indian Journal of Technical Education, Vol. 47, Special Issue 1 · UGC Care</p></div>
+    <div class="pub"><span class="year">2024</span><h3>Social Media Sentiment Analysis using AWS Cloud</h3><p>Indian Journal of Technical Education, Vol. 47, Special Issue 1 · UGC Care</p></div>
+    <div class="pub"><span class="year">2024</span><h3>A Survey on Comprehensive Challenges in Storage-as-a-Service in Cloud Computing</h3><p>Indian Journal of Technical Education, Vol. 47, Special Issue 1 · UGC Care</p></div>
+    <div class="pub"><span class="year">2024</span><h3>Machine Learning Solutions for Cyberbullying Detection: A Review of Recent Advances</h3><p>Indian Journal of Technical Education, Vol. 47, Special Issue 1 · UGC Care</p></div>
+    <div class="pub"><span class="year">2024</span><h3>Exploring Blockchain Application and Techniques for Healthcare Data Security and Privacy: A Review</h3><p>Indian Journal of Technical Education, Vol. 47, Special Issue 2 · UGC Care</p></div>
+    <div class="pub"><span class="year">2024</span><h3>Blockchain Integration in Medical Supply Chains: An Extensive Survey</h3><p>Indian Journal of Technical Education, Vol. 47, Special Issue 2 · UGC Care</p></div>
+    <div class="pub"><span class="year">2023</span><h3>Automatic Machine Learning-Based Epilepsy Detection</h3><p>International Journal of Advanced Research in Science, Communication and Technology (IJARSCT)</p></div>
+    <div class="pub"><span class="year">2023</span><h3>Automatic Epilepsy Detection using Machine Learning</h3><p>IJFMR, Vol. 5, Issue 5 · DOI 10.36948/ijfmr.2023.v05i05.8298</p></div>
+    <div class="pub"><span class="year">2022</span><h3>A Research on Efficient Spam Detection Technique for IoT Devices Using Machine Learning</h3><p>NeuroQuantology, Vol. 20, Issue 18 · DOI 10.48047/NQ.2022.20.18.NQ88057 · Scopus</p></div>
+    <div class="pub"><span class="year">2022</span><h3>A Novel Approach for Tracing Medicines in Healthcare Supply-Chain to Avoid Counterfeiting Using Blockchain and QR Code</h3><p>NeuroQuantology, Vol. 20, Issue 6 · DOI 10.14704/Nq.2022.20.6.NQ22883 · Scopus</p></div>
+    <div class="pub"><span class="year">2022</span><h3>Indoor Navigation System for Public Evacuation in Emergency Situation</h3><p>Journal of Physics: Conference Series, 2327 (2022) 012062 · DOI 10.1088/1742-6596/2327/1/012062 · Scopus</p></div>
+    <div class="pub"><span class="year">2022</span><h3>Machine Learning Approach for High-Risk Prediction of Cardiovascular Diseases</h3><p>International Journal of Health Sciences, Vol. 6(S2) · DOI 10.53730/ijhs.v6nS2.7828 · Scopus</p></div>
+    <div class="pub"><span class="year">2021</span><h3>Optimization of VM Migration Overhead Based on Decision Time Along With Hot and Cold Spot Parameter</h3><p>Vidyabharati International Interdisciplinary Research Journal · Web of Science</p></div>
+    <div class="pub"><span class="year">2019</span><h3>Load Prediction Analysis Based on Virtual Machine Execution Time using Optimal Sequencing Algorithm in Cloud Federated Environment</h3><p>International Journal of Information Technology, Springer · DOI 10.1007/s41870-019-00282-1 · Scopus</p></div>
+    <div class="pub"><span class="year">2018</span><h3>A Novel Energy Efficient Resource Management System in Cloud Computing Environment</h3><p>International Journal of Engineering and Technology, Vol. 7 (4.19) · Scopus</p></div>
+    <div class="pub"><span class="year">2016</span><h3>A Review on Resource Allocation and VM Scheduling Techniques and a Model for Efficient Resource Management in Cloud Computing Environment</h3><p>IEEE Xplore, ICTBIG 2016 · DOI 10.1109/ICTBIG.2016.7892646 · Scopus</p></div>
+  </div>
+</section>
+
+<section id="patents">
+  <div class="section-head"><div class="eyebrow">07 · Intellectual Property</div><h2 class="section-title">Patents</h2></div>
+  <div class="grid3">
+    <div class="award"><span class="tag">Granted Design Patent</span><h3>AI-Based Drone for Site Inspection</h3><p>Design No. 450681-001 · 07/03/2025</p></div>
+    <div class="award"><span class="tag">Granted Patent</span><h3>Optimal Resource Management Strategies: A Virtual Machine Migration Perspective</h3><p>Application No. 201721031953 · Granted 28/06/2024</p></div>
+    <div class="award"><span class="tag">Published Patent</span><h3>Payment Processing Platform with Payment Making Platform for Differentiated Payment Allocations Using Cryptocurrency</h3><p>Application No. 202421007379 A · Published 23/02/2024</p></div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="section-head"><div class="eyebrow">08 · Recognition</div><h2 class="section-title">Awards &amp; Achievements</h2></div>
+  <div class="grid2">
+    <div class="award"><span class="tag">2025 · Award</span><h3>Best Teacher Award 2025</h3><p>Swapnpurti Education Sanstha, Jejuri, Pune</p></div>
+    <div class="award"><span class="tag">2025 · Award</span><h3>Engineering Achiever Award 2025</h3><p>Institution of Engineers – Ahilyanagar Local Centre</p></div>
+    <div class="award"><span class="tag">2020 · Award</span><h3>Research Excellence Award</h3><p>Institute of Scholars (InSc), Bangalore</p></div>
+    <div class="award"><span class="tag">2017 · Best Paper</span><h3>An Efficient Technique for Resource Management in Cloud Computing Environment</h3><p>cPGCON 2017 · Sandip Institute of Technology &amp; Research Center, Nashik</p></div>
+    <div class="award"><span class="tag">2016–17 · Award</span><h3>CSI Paper Presenter Award</h3><p>International Conference</p></div>
+  </div>
+</section>
+
+<section id="books">
+  <div class="section-head"><div class="eyebrow">09 · Publications</div><h2 class="section-title">Books</h2></div>
+  <div class="grid3">
+    <div class="card"><h3>Introduction to Software Testing</h3><p class="note">Amazon Kindle Edition · ASIN B0DJ88QYN7 · 1 Oct 2024</p></div>
+    <div class="card"><h3>Application of Blockchain Technology in Internet of Things, 1e</h3><p class="note">CiiT Publications · ISBN 9789361261398</p></div>
+    <div class="card"><h3>Optimum Space and Security in 3D Password Scheme</h3><p class="note">LAP Lambert Academic Publishing · 31 Aug 2015</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head"><div class="eyebrow">10 · Connect</div><h2 class="section-title">Contact</h2></div>
+  <div class="card">
+    <h3>Dr. Shrinivas K. Sonkar</h3>
+    <p>Head &amp; Associate Professor, Department of Computer Engineering<br>
+    Amrutvahini College of Engineering, Sangamner<br>
+    Dist. Ahmednagar – 422608, Maharashtra, India</p>
+    <p><strong>Email:</strong> <a href="mailto:sonkar83@gmail.com">sonkar83@gmail.com</a><br>
+    <strong>Phone:</strong> <a href="tel:+919970061302">+91 99700 61302</a></p>
+    <p class="note">Professional profile links such as Google Scholar, ORCID, IEEE and LinkedIn can be added here once the exact profile URLs are provided.</p>
+  </div>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="container footer-row">
+    <div><h2>Dr. Shrinivas K. Sonkar</h2><p>Academic Portfolio · Computer Engineering</p></div>
+    <div><p><a href="#home">Back to top ↑</a></p><p class="note">© 2026 Dr. Shrinivas K. Sonkar</p></div>
+  </div>
+</footer>
+
+</body>
+</html>
